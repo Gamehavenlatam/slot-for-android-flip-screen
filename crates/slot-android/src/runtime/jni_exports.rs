@@ -1120,6 +1120,13 @@ pub extern "system" fn Java_fyi_slot_konkr_MainActivity_nativeRotateDelays<'a>(
 }
 
 #[unsafe(no_mangle)]
+pub extern "system" fn Java_fyi_slot_konkr_MainActivity_nativeScreenFlipped(
+    _env: *mut c_void, _this: *mut c_void,
+) -> jboolean {
+    SCREEN_FLIPPED.load(Ordering::Acquire) as jboolean
+}
+
+#[unsafe(no_mangle)]
 pub extern "system" fn Java_fyi_slot_konkr_MainActivity_nativeLidStep(
     _env: *mut c_void, _this: *mut c_void,
 ) { push(Input::LidStep); }

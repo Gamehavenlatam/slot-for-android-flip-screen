@@ -42,8 +42,8 @@ android {
     // installation, its preferences, ROM grants or native save folder.
     buildTypes {
         getByName("debug") {
-            applicationIdSuffix = ".diag"
-            versionNameSuffix = "-mac-lab"
+            applicationIdSuffix = ".rev"
+            versionNameSuffix = "-rev"
             isDebuggable = true
         }
     }
